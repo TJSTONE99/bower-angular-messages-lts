@@ -1,2 +1,3 @@
-require('./angular-messages');
-module.exports = 'ngMessages';
+import './angular-messages.js';
+
+export default window.ngMessages;
